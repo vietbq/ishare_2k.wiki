@@ -19,5 +19,7 @@
 
 # ページ
 
-[データベース定義](https://github.com/vietbq/ishare_2k/wiki/データベース定義)
-[データーのグラフ](https://github.com/vietbq/ishare_2k/wiki/データーのグラフ)
+- [データベース定義](https://github.com/vietbq/ishare_2k/wiki/データベース定義)
+
+
+- [データーのグラフ](https://github.com/vietbq/ishare_2k/wiki/データーのグラフ)
